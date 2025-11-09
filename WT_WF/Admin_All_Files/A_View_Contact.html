@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Contact Queries Page (Admin side)</title>
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #74ebd5, #ACB6E5);
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #f4f4f4;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ddd;
+    }
+    header h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .btn-home {
+      margin-left: auto;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .container-box {
+      width: 85%;
+      margin: 30px auto;
+      background: white;
+      border: 1.5px solid #bbb;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .logo-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+    .logo-section img {
+      width: 60px;
+      height: 60px;
+    }
+    .logo-section h3 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+    h4 {
+      text-align: center;
+      margin-bottom: 25px;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+    .row-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      border: 1.5px solid #ccc;
+      border-radius: 8px;
+      padding: 10px 55px;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+      background-color: #fafafa;
+    }
+    .row-box img {
+      width: 80px;
+      height: 80px;
+      border: 1px solid #999;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .data-box {
+      border: 1.5px solid #aaa;
+      border-radius: 6px;
+      padding: 7px 30px;
+      background: white;
+      text-align: center;
+      font-weight: 500;
+      font-size: 15px;
+      min-width: 130px;
+      max-width: 220px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .data-box.query {
+      min-width: 300px;
+      max-width: 300px;
+      text-align: left;
+    }
+    .action-box {
+      display: flex;
+      flex-direction: row;
+      gap: 18px;
+      align-items: center;
+    }
+    .action-btn {
+      padding: 8px 18px;
+      min-width: 90px;
+      font-size: 15px;
+      font-weight: 600;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-solve {
+      background-color: #4CAF50;
+      color: white;
+    }
+    .btn-solve:hover {
+      background-color: #388e3c;
+      color: #fff;
+    }
+    .btn-ignore {
+      background-color: #eee;
+      color: #d32f2f;
+      border: 1.2px solid #d32f2f;
+    }
+    .btn-ignore:hover {
+      background-color: #d32f2f;
+      color: #fff;
+    }
+    @media (max-width: 1000px) {
+      .container-box { width: 99%; padding: 10px; }
+      .row-box { flex-direction: column; padding: 10px 12px; text-align: center; gap: 10px; }
+      .logo-section h3 { font-size: 18px; }
+      .logo-section img { width: 45px; height: 45px; }
+      .data-box { width: 90%; min-width: unset; font-size: 14px; padding: 7px 6px; }
+      .data-box.query { min-width: 100%; max-width: 100%; }
+      .row-box img { width: 54px; height: 54px; }
+      .action-box { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>View Contact Queries Page (Admin side)</h2>
+    <button class="btn btn-outline-secondary btn-home">Home</button>
+  </header>
+  <div class="container-box">
+    <div class="logo-section">
+      <img src="D:\N_B_TECH_CSE\WT_WF\logo.png" alt="Website Logo">
+      <h3>SpiceJet</h3>
+    </div>
+    <h4>Recent Queries</h4>
+    <!-- Query 1 -->
+    <div class="row-box">
+      <img src="D:\N_B_TECH_CSE\WT_WF\user_img.jpeg" alt="User Image">
+      <div class="data-box">John Doe</div>
+      <div class="data-box query">How do I change my booking?</div>
+      <div class="action-box">
+        <button class="action-btn btn-solve">Solve</button>
+        <button class="action-btn btn-ignore">Ignore</button>
+      </div>
+    </div>
+    <!-- Query 2 -->
+    <div class="row-box">
+      <img src="D:\N_B_TECH_CSE\WT_WF\user_img.jpeg" alt="User Image">
+      <div class="data-box">Jane Smith</div>
+      <div class="data-box query">Can I get a refund?</div>
+      <div class="action-box">
+        <button class="action-btn btn-solve">Solve</button>
+        <button class="action-btn btn-ignore">Ignore</button>
+      </div>
+    </div>
+    <!-- Query 3 -->
+    <div class="row-box">
+      <img src="D:\N_B_TECH_CSE\WT_WF\user_img.jpeg" alt="User Image">
+      <div class="data-box">Amit Patel</div>
+      <div class="data-box query">Help with login issue</div>
+      <div class="action-box">
+        <button class="action-btn btn-solve">Solve</button>
+        <button class="action-btn btn-ignore">Ignore</button>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

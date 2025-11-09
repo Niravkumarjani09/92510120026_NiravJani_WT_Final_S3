@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us Page</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Top header (page name + menu) */
+    header {
+      background: #f4f4f4;
+      border-bottom: 1px solid #ccc;
+      padding: 10px 20px;
+    }
+    .header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header-bar h4 {
+      margin: 0;
+    }
+    .menu-icon {
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* Main white box */
+    .about-container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      border: 1px solid #000;
+      background: #fff;
+    }
+
+    /* Logo + name + buttons row */
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .logo-name {
+      display: flex;
+      align-items: center;
+    }
+    .logo {
+      width: 70px;
+      height: 70px;
+      margin-right: 10px;
+      border: 1px solid #ccc;
+    }
+    .website-name {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .nav-buttons button {
+      margin-left: 10px;
+      border: 1px solid #000;
+      background: #2563eb;
+      color: #fff;
+      padding: 5px 15px;
+      border-radius: 3px;
+    }
+    .nav-buttons button:hover {
+      background: #0ea603;
+      color: white;
+      transition: background 0.3s ease;
+    }
+
+    /* About section */
+    .about-title {
+      text-align: center;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .info-section {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .info-item img {
+      width: 100px;
+      height: 100px;
+      margin-bottom: 10px;
+    }
+
+    .about-text {
+      text-align: justify;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top header -->
+  <header>
+    <div class="header-bar">
+      <h4>About Us Page</h4>
+      <div class="menu-icon" id="menuIcon">☰</div>
+    </div>
+  </header>
+
+  <!-- Main container -->
+  <div class="about-container">
+
+    <!-- First row: logo + name + buttons -->
+    <div class="top-row">
+      <div class="logo-name">
+        <div class="logo">
+          <img src="C:\Users\samsung\Desktop\WT_WF\logo.png" alt="Website Logo" style="width:100%;height:100%;">
+        </div>
+        <h5 class="website-name">Website Name</h5>
+      </div>
+      <div class="nav-buttons">
+        <button id="homeBtn">Home</button>
+        <button id="bookTicketsBtn">Book Tickets</button>
+        <button id="contactUsBtn">Contact Us</button>
+      </div>
+    </div>
+
+    <!-- About Us title -->
+    <h4 class="about-title">About Us</h4>
+
+    <!-- Contact Info -->
+    <div class="info-section">
+      <div class="info-item">
+        <img src="C:\Users\samsung\Desktop\WT_WF\phone.png" alt="Phone Icon">
+        <p><b>Phone</b><br>0123456789</p>
+      </div>
+      <div class="info-item">
+        <img src="C:\Users\samsung\Desktop\WT_WF\home.png" alt="Home Icon">
+        <p><b>Address</b><br>abc, street-1<br>near xyz,<br>India</p>
+      </div>
+      <div class="info-item">
+        <img src="C:\Users\samsung\Desktop\WT_WF\email.png" alt="Email Icon">
+        <p><b>Email</b><br>abc@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- About Us Text -->
+    <div class="about-text">
+      <p>
+        At SkyJet, we make flight booking easy and stress-free. Our goal is to help you find and book the right flight quickly, with clear prices and seat choices. Whether you're flying for work or a holiday, we're here to make your journey smooth from start to finish.
+      </p>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
